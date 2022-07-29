@@ -28,4 +28,4 @@ Make sure you switch to the `master` or `dev` branch. For Railway, you can do th
 
 ## If you still would like to limit the bot to serve you only...
 
-Please read the [[FAQ : General]] and [[FAQ : Operational]]
+Please read the [[FAQ  General]] and [[FAQ  Operational]]
