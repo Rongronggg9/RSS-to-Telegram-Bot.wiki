@@ -5,5 +5,5 @@
 * [Translation Guide](https://github.com/Rongronggg9/RSS-to-Telegram-Bot/wiki/Translation-Guide)
 * [Metrics](https://github.com/Rongronggg9/RSS-to-Telegram-Bot/wiki/Metrics-and-Monitoring)
 * [Migration Guide](https://github.com/Rongronggg9/RSS-to-Telegram-Bot/wiki/Migration-Guide)
-* [FAQ General](https://github.com/Rongronggg9/RSS-to-Telegram-Bot/wiki/FAQ%20General)
-* [FAQ Operational](https://github.com/Rongronggg9/RSS-to-Telegram-Bot/wiki/FAQ%20Operational)
+* [FAQ General](https://github.com/Rongronggg9/RSS-to-Telegram-Bot/wiki/FAQ--General)
+* [FAQ Operational](https://github.com/Rongronggg9/RSS-to-Telegram-Bot/wiki/FAQ--Operational)
